@@ -13,7 +13,7 @@
     <h3>For you and your friends</h3>
     <p>A server at home, at a LAN party or on a VPS that only your group uses. Share its address; friends type it into
       the <i>+ Server by address...</i> row. It is yours: turn it off whenever you like, nobody else depends on it. No
-      listing and no rules. (To host a single game on your own PC you need no server at all: use <i>On my PC</i>.)</p>
+      listing and no rules. (To play with friends from your own PC you need no separate server: use <i>On my PC</i>.)</p>
   </article>
   <article class="card">
     <h3>For everyone: the public list</h3>
@@ -43,7 +43,7 @@
   <tbody>
     <tr><td>27000</td><td>UDP</td><td>NameServer (first contact)</td><td>yes</td></tr>
     <tr><td>27001</td><td>UDP</td><td>MasterServer (lobby)</td><td>yes</td></tr>
-    <tr><td>27002</td><td>UDP</td><td>GameServer (the game itself)</td><td>yes</td></tr>
+    <tr><td>27002</td><td>UDP</td><td>GameServer (the room: relays game messages)</td><td>yes</td></tr>
     <tr><td>27080</td><td>TCP</td><td>Status endpoint (<code>/status</code>, <code>/healthz</code>)</td><td>yes, for server choice</td></tr>
     <tr><td>5088</td><td>TCP</td><td>LuxonServer's web API, <b>loopback only</b></td><td><b>never</b></td></tr>
   </tbody>
