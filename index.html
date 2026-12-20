@@ -24,7 +24,7 @@
 {"@context": "https://schema.org", "@graph": [
   {"@type": "WebSite", "@id": "https://haulnet.cc/#website", "name": "Haulnet", "url": "https://haulnet.cc/"},
   {"@type": "SoftwareApplication", "name": "Haulnet", "url": "https://haulnet.cc/",
-   "description": "Free, open-source mod for R.E.P.O.: host games on your own PC, a Haulnet server or any server by address instead of Photon Cloud.",
+   "description": "Free, open-source mod for R.E.P.O.: connect players through your own PC, a Haulnet server or any server by address instead of Photon Cloud.",
    "applicationCategory": "GameApplication", "operatingSystem": "Windows", "license": "https://opensource.org/license/mit",
    "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
    "codeRepository": "https://github.com/haulnet/haulnet-repo", "sameAs": ["https://github.com/haulnet"]}
@@ -44,8 +44,8 @@
       <div class="hero-text">
         <p class="pill"><span class="dot accent" aria-hidden="true"></span><span>{{status_line}}</span></p>
         <h1>Play R.E.P.O. with friends on a server <em>you&nbsp;control</em>.</h1>
-        <p class="lead">R.E.P.O. runs every online game through Photon Cloud, even when friends sit on the same network.
-          Haulnet is a free, open-source mod that lets the game live on your own PC, on a Haulnet server or on any
+        <p class="lead">R.E.P.O. sends every online game through Photon Cloud, even when friends sit on the same network.
+          Haulnet is a free, open-source mod that connects the players through your own PC, a Haulnet server or any
           server by address instead. No Photon account, no admin rights. Until you pick Haulnet, the game plays exactly
           as without the mod.</p>
         <p class="actions">
@@ -130,9 +130,11 @@
   <section class="section wrap reveal" id="how">
     <div class="section-head">
       <p class="eyebrow">Three ways to play</p>
-      <h2>Pick where the game lives</h2>
+      <h2>Pick where players meet</h2>
       <p>All three sit on the game's own region page, in a <b>HAULNET</b> tab next to the usual Photon Cloud regions.
-        Friends join the way they always do: accept the Steam invite, which tells their Haulnet where the game lives.</p>
+        Friends join the way they always do: accept the Steam invite, which tells their Haulnet where to connect.
+        The game itself runs on the host's PC, as always in R.E.P.O.; the server relays messages between the players
+        (<a href="/docs/#how">how it works</a>).</p>
     </div>
     <div class="cards">
       <article class="card">

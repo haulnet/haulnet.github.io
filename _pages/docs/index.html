@@ -1,11 +1,11 @@
 <!-- title: Documentation -->
 <!-- description: What Haulnet is and how it works, how to install it, play on your PC or a server, run your own server, fix common problems, and answers to common questions. -->
 <h1>Haulnet documentation</h1>
-<p class="lead">Haulnet is a free, open-source mod for R.E.P.O. It lets a game live on your own PC, on a Haulnet
-  server or on any server by address, instead of Photon Cloud.</p>
+<p class="lead">Haulnet is a free, open-source mod for R.E.P.O. It connects the players through your own PC, a
+  Haulnet server or any server by address, instead of Photon Cloud.</p>
 <p>It is useful when no Photon Cloud region is close to you (a Haulnet server can stand in any city), when you want a
   server of your own for your friends or for everyone, and when you want to play directly with friends from your own
-  PC, with no server in between. <a href="/#who">Who it's for</a>.</p>
+  PC, with no outside server in between. <a href="/#who">Who it's for</a>.</p>
 
 <h2 id="guides">Guides</h2>
 <div class="cards">
@@ -20,8 +20,8 @@
 </div>
 
 <h2 id="how">How it works</h2>
-<p>R.E.P.O. uses Photon for multiplayer: every player connects to a Photon server, which relays the game between
-  them. That server normally lives in Photon Cloud, the game's online service, even when both players sit on the
+<p>R.E.P.O. uses Photon for multiplayer: every player connects to a Photon server, which relays messages
+  between them and keeps the list of games. That server normally lives in Photon Cloud, the game's online service, even when both players sit on the
   same network. Haulnet points the game at a different, Photon-compatible server instead:
   <a href="https://github.com/niansa/LuxonServer">LuxonServer</a>, an open-source implementation by its own author.</p>
 <ul>
@@ -33,7 +33,13 @@
   <li><b>Server by address:</b> any server you or a friend runs, listed or not; its address goes into the row
     <b>+ Server by address...</b></li>
 </ul>
-<p>The Steam invite carries where the game lives, so friends follow it as usual. Until you pick a row in the
+<p id="where-the-game-runs">Whichever you pick, the game itself runs in the host's game, on the PC of the player who
+  created the lobby, as it always does in R.E.P.O. A Haulnet server does what Photon's servers do: it relays messages
+  between the players and keeps the list of games. It is not a dedicated game server: when the host leaves, the game
+  ends for everyone, as on Photon Cloud. What a Haulnet server adds is a place everyone can reach, so nobody needs to
+  reach the host's PC, and it can stand in any city, close to its players. Lobby password, kick and ban are enforced
+  by the host's Haulnet.</p>
+<p>The Steam invite tells friends' Haulnet where to connect, so friends follow it as usual. Until you pick a row in the
   HAULNET tab, the game plays exactly as without the mod.</p>
 
 <h2 id="releases">Releases</h2>
@@ -82,6 +88,10 @@
   <dt id="kick">I kicked a friend and now they are banned. Is that a bug?</dt>
   <dd>No: in R.E.P.O. the kick button bans the player from the current game, with or without Haulnet. The ban ends
     when you return to the main menu and create a new game.</dd>
+  <dt id="dedicated">Is a Haulnet server a dedicated server?</dt>
+  <dd>No. R.E.P.O. has no dedicated-server mode: the game runs on the host's PC and ends when the host leaves. A
+    Haulnet server relays messages between the players, like Photon's servers; see
+    <a href="#where-the-game-runs">How it works</a>.</dd>
   <dt id="rejoin">My friend cannot rejoin during a level.</dt>
   <dd>That is the game's own rule: joining works in the lobby, not while a level runs, with or without Haulnet.</dd>
   <dt id="game-update">The game was updated. What happens to Haulnet?</dt>
